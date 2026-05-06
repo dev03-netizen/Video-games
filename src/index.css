@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-primary: #020617; /* slate-950 */
+  --color-secondary: #0f172a; /* slate-900 */
+  --color-accent: #4f46e5; /* indigo-600 */
+  --color-accent-light: #818cf8; /* indigo-400 */
+  --color-accent-hover: #4338ca; /* indigo-700 */
+  --color-border: #1e293b; /* slate-800 */
+  --color-muted: #94a3b8; /* slate-400 */
+}
+
+@layer base {
+  body {
+    @apply bg-primary text-slate-100 font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-white;
+  }
+}
+
+.glass {
+  @apply bg-secondary/50 backdrop-blur-md border border-border;
+}
+
+.btn-primary {
+  @apply bg-accent text-white px-6 py-3 rounded-xl font-bold transition-all hover:bg-accent-hover active:scale-95 shadow-[0_0_15px_rgba(79,70,229,0.3)];
+}
+
+.btn-outline {
+  @apply border border-border text-slate-100 px-6 py-3 rounded-xl font-bold transition-all hover:bg-white hover:text-primary active:scale-95;
+}
+
+.card-tech {
+  @apply bg-secondary border border-border rounded-2xl p-6 transition-all hover:border-accent/40 hover:shadow-[0_10px_30px_rgba(0,0,0,0.5)];
+}
+
